@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_settings"
+        android:title="Настройки"
+        android:icon="@drawable/ic_menu"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_statistics"
+        android:title="Статистика"
+        android:icon="@drawable/ic_statistics"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_calendar"
+        android:title="Календарь"
+        android:icon="@drawable/ic_calendar"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_vacation"
+        android:title="Каникулы"
+        android:icon="@drawable/ic_vacation"
+        app:showAsAction="never" />
+
+</menu>

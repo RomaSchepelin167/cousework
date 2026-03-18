@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ScheduleApp</string>
+
+    <!-- Иконки для отображения -->
+    <string name="book">📚</string>
+    <string name="teacher">👤</string>
+    <string name="room">📍</string>
+    <string name="time">⏰</string>
+
+    <!-- Дни недели -->
+    <string name="monday">Понедельник</string>
+    <string name="tuesday">Вторник</string>
+    <string name="wednesday">Среда</string>
+    <string name="thursday">Четверг</string>
+    <string name="friday">Пятница</string>
+    <string name="saturday">Суббота</string>
+</resources>
